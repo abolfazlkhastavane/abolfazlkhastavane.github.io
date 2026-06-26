@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>سایتوفیل | طراحی سایت و توسعه وب حرفه‌ای | Sitophil</title>
-    <meta name="description" content="سایتوفیل (Sitophil)؛ آژانس طراحی و توسعه وب به سرپرستی پزشکی که برنامه‌نویس هم هست. طراحی سایت مدرن، برنامه‌نویسی اختصاصی، سئو تکنیکال و امنیت سایبری با دقت بالینی.">
-    <meta name="keywords" content="طراحی سایت, برنامه نویسی وب, سئو, سایتوفیل, Sitophil, طراحی سایت هکری, توسعه وب">
+    <title>دکتر ابوالفضل خستوانه | مهندسی نرم‌افزار و توسعه وب حرفه‌ای | Abolfazl Khastavane</title>
+    <meta name="description" content="دکتر ابوالفضل خستوانه؛ پزشک و برنامه‌نویس. ارائه راهکارهای نوین در طراحی سایت، برنامه‌نویسی اختصاصی، سئو تکنیکال و امنیت سایبری با دقت و تحلیل بالینی.">
+    <meta name="keywords" content="طراحی سایت, برنامه نویسی وب, سئو, ابوالفضل خستوانه, Abolfazl Khastavane, توسعه وب اختصاصی, مهندسی نرم‌افزار">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://sitophil.com">
-    <meta property="og:title" content="سایتوفیل | آینده وب">
+    <link rel="canonical" href="https://khastavane.ir">
+    <meta property="og:title" content="دکتر ابوالفضل خستوانه | تلفیق تخصص پزشکی و مهندسی نرم‌افزار">
     <meta property="og:description" content="طراحی وبسایت‌های استاتیک و داینامیک با جلوه‌های ویژه سه بعدی.">
     <meta property="og:type" content="website">
 
@@ -178,21 +178,22 @@
             gap: 30px;
             max-width: 1200px;
             margin: 0 auto;
+            perspective: 1500px; /* Enhanced 3D perspective */
         }
 
         .card {
             background: rgba(10, 10, 10, 0.8);
             border: 1px solid var(--dim-green);
             padding: 30px;
-            transition: all 0.3s ease;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
             position: relative;
             overflow: hidden;
+            transform-style: preserve-3d; /* For 3D children */
         }
 
         .card:hover {
             border-color: var(--terminal-green);
-            transform: translateY(-5px);
-            box-shadow: 0 5px 20px rgba(0, 255, 65, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 255, 65, 0.15);
         }
 
         .card i {
@@ -482,6 +483,7 @@
             max-width: 1200px;
             margin: 0 auto;
             align-items: center;
+            perspective: 2000px;
         }
         .founder-heading {
             font-size: clamp(1.8rem, 4vw, 2.6rem);
@@ -637,6 +639,17 @@
         @media (max-width: 850px) {
             .founder-grid { grid-template-columns: 1fr; }
             .ecg-visual { margin-top: 40px; }
+            .reveal-text-container { width: 95%; font-size: clamp(1.2rem, 5vw, 2rem); }
+        }
+
+        @media (max-width: 480px) {
+            .grid-container { grid-template-columns: 1fr; }
+            .card { padding: 20px; }
+            .section-title { font-size: 2rem; }
+            .kicker-badge { font-size: 0.7rem; padding: 4px 12px; }
+            .timeline::before { right: 20px; }
+            .timeline-item { padding-right: 50px; }
+            .timeline-marker { width: 40px; height: 40px; font-size: 1rem; right: 0; }
         }
 
     </style>
@@ -653,7 +666,7 @@
             var overlay = document.getElementById('boot-overlay');
             var textEl = document.getElementById('boot-text');
             var seen = false;
-            try { seen = sessionStorage.getItem('sitophil_booted'); } catch(e) {}
+            try { seen = sessionStorage.getItem('khastavane_booted'); } catch(e) {}
 
             if (reduceMotion || seen) {
                 overlay.classList.add('hide');
@@ -661,7 +674,7 @@
             }
 
             var lines = [
-                'BOOTING SITOPHIL_OS...',
+                'BOOTING KHASTAVANE_OS...',
                 'LOADING MODULE: DIAGNOSIS.exe ... OK',
                 'LOADING MODULE: DEVELOPMENT.exe ... OK',
                 'SCANNING FOR BUGS ... NONE FOUND',
@@ -673,7 +686,7 @@
                 if (lineIndex >= lines.length) {
                     setTimeout(function(){
                         overlay.classList.add('hide');
-                        try { sessionStorage.setItem('sitophil_booted', '1'); } catch(e) {}
+                        try { sessionStorage.setItem('khastavane_booted', '1'); } catch(e) {}
                     }, 500);
                     return;
                 }
@@ -700,46 +713,46 @@
     <main>
         <header>
             <div class="kicker-badge"><span class="dot"></span> whoami → MD + Full-Stack Developer</div>
-            <h1 class="tech-font green-glow">SITOPHIL</h1>
-            <p class="subtitle">معماری دیجیتال | سئو | توسعه وب</p>
-            <a href="javascript:void(0)" onclick="openContactForm()" class="cta-btn tech-font" style="margin-top: 1.5rem; padding: 10px 30px; font-size: 1rem;">تماس با ما</a>
+            <h1 class="tech-font green-glow">A. KHASTAVANE</h1>
+            <p class="subtitle">مهندسی نرم‌افزار | دقت پزشکی | راهکارهای هوشمند وب</p>
+            <a href="javascript:void(0)" onclick="openContactForm()" class="cta-btn tech-font" style="margin-top: 1.5rem; padding: 10px 30px; font-size: 1rem;">ارتباط با من</a>
             <div class="scroll-indicator tech-font">▼ SCROLL TO BEGIN DIAGNOSIS</div>
         </header>
 
         <section class="pinned-section">
             <div class="reveal-text-container" id="text-reveal">
-                در سایتوفیل، ما کدها را به هنر تبدیل می‌کنیم. وب‌سایت شما فقط یک آدرس اینترنتی نیست، بلکه هویت دیجیتال شماست. ما با استراتژی دقیق و طراحی جسورانه، شما را در صفحه اول گوگل و در ذهن مشتریانتان ماندگار می‌کنیم. سرعت بالا، امنیت مطلق و طراحی خیره‌کننده، استاندارد ماست.
+                ما در اینجا کدها را با استانداردهای دقیق مهندسی و نگاهی تحلیل‌گر به هنر تبدیل می‌کنیم. وب‌سایت شما تنها یک آدرس اینترنتی نیست، بلکه هویت دیجیتال حرفه‌ای شماست. با استراتژی دقیق و طراحی مدرن، جایگاه شما را در فضای رقابتی تثبیت می‌کنیم.
             </div>
         </section>
 
         <section class="services-section" id="services">
-            <h2 class="section-title">خدمات ما</h2>
+            <h2 class="section-title">خدمات تخصصی</h2>
             <div class="grid-container">
                 <article class="card">
                     <i class="fas fa-code"></i>
-                    <h3>توسعه اختصاصی وب</h3>
-                    <p>کدنویسی تمیز و بهینه (Clean Code) با جدیدترین تکنولوژی‌های روز دنیا برای سرعتی مافوق تصور.</p>
+                    <h3>توسعه زیرساخت‌های وب</h3>
+                    <p>پیاده‌سازی کدنویسی استاندارد و بهینه (Clean Code) با بهره‌گیری از مدرن‌ترین فناوری‌های جهانی جهت دستیابی به بالاترین سطح عملکرد.</p>
                 </article>
                 <article class="card">
                     <i class="fas fa-search-dollar"></i>
-                    <h3>سئو تکنیکال (SEO)</h3>
-                    <p>بهینه‌سازی عمیق ساختار سایت برای موتورهای جستجو. ما زبان گوگل را بهتر از هر کسی می‌فهمیم.</p>
+                    <h3>بهینه‌سازی موتورهای جستجو</h3>
+                    <p>تحلیل عمیق و سئو تکنیکال منطبق بر آخرین الگوریتم‌های گوگل جهت ارتقای جایگاه رقابتی شما در فضای دیجیتال.</p>
                 </article>
 
                 <article class="card">
                     <i class="fas fa-shield-alt"></i>
-                    <h3>امنیت سایبری</h3>
-                    <p>پیاده‌سازی پروتکل‌های امنیتی پیشرفته برای حفاظت از داده‌های ارزشمند شما و مشتریانتان.</p>
+                    <h3>امنیت و پایداری سیستم</h3>
+                    <p>استقرار پروتکل‌های امنیتی پیشرفته و لایه‌های حفاظتی جهت تضمین امنیت داده‌ها و حریم خصوصی کاربران.</p>
                 </article>
                 <article class="card">
                     <i class="fas fa-robot"></i>
-                    <h3>اتوماسیون و بات‌های هوشمند</h3>
-                    <p>از ربات‌های تلگرام تا اسکریپت‌های استخراج داده؛ کارهای تکراری را به ماشین می‌سپاریم تا شما روی کسب‌وکارتان تمرکز کنید.</p>
+                    <h3>هوشمندسازی فرآیندها</h3>
+                    <p>طراحی و اجرای راه‌کارهای اتوماسیون و بات‌های هوشمند جهت کاهش هزینه‌های عملیاتی و تمرکز بر توسعه کسب‌وکار.</p>
                 </article>
                 <article class="card">
                     <i class="fas fa-wand-magic-sparkles"></i>
-                    <h3>طراحی تجربه کاربری (UI/UX)</h3>
-                    <p>رابطی که کاربر را گیج نمی‌کند، مجذوب می‌کند. هر کلیک، مسیری مشخص و بدون اصطکاک به سمت هدف شما دارد.</p>
+                    <h3>مهندسی تجربه کاربری</h3>
+                    <p>طراحی رابط کاربری بصری و مهندسی تجربه کاربری (UI/UX) با هدف افزایش نرخ تبدیل و وفادارسازی مشتریان.</p>
                 </article>
             </div>
         </section>
@@ -748,11 +761,11 @@
             <span class="cmd-line">$ <span>whoami</span></span>
             <div class="founder-grid">
                 <div class="founder-text reveal-up">
-                    <h2 class="founder-heading">وقتی یک پزشک، کیبورد را انتخاب کرد</h2>
-                    <p>بنیان‌گذار سایتوفیل، <span class="founder-name-placeholder">[نام شما]</span>، پزشکی است که مسیرش را از اتاق ویزیت به دنیای کد کشاند. سال‌ها پیش از تأسیس سایتوفیل، در کنار بیمارانش یاد گرفت که هر علامت نشانه‌ی یک ریشه‌ی عمیق‌تر است، نه چیزی که فقط باید موقتاً ساکت شود.</p>
-                    <p>همین نگاه را آورد به دنیای وب: پیش از نوشتن حتی یک خط کد، مشکل واقعی کسب‌وکار شما را تشخیص می‌دهد. نتیجه؟ تیمی که با دقت بالینی فکر می‌کند و با سرعت یک برنامه‌نویس حرفه‌ای اجرا می‌کند.</p>
+                    <h2 class="founder-heading">تلفیق دانش پزشکی و مهندسی نرم‌افزار</h2>
+                    <p>دکتر ابوالفضل خستوانه، پزشکی است که تخصص خود را در دنیای برنامه‌نویسی و توسعه وب به کار گرفته است. ایشان با درک عمیق از سیستم‌های پیچیده انسانی، همین دقت و تحلیل را به دنیای کدنویسی وارد کرده است.</p>
+                    <p>رویکرد ما در توسعه وب، فراتر از کدنویسی صرف است؛ ما با نگاهی تشخیصی به نیازهای کسب‌وکار شما، راهکارهایی ریشه‌ای و پایدار ارائه می‌دهیم. نتیجه این رویکرد، محصولی با دقت بالینی و کارایی مهندسی است.</p>
 
-                    <blockquote class="quote-block">«هر پروژه، مثل یک پرونده‌ی بالینی است؛ علائم را می‌خوانیم، تشخیص می‌دهیم، و با دقت درمان می‌کنیم.»</blockquote>
+                    <blockquote class="quote-block">«هر پروژه یک ساختار زنده است؛ علائم را تحلیل می‌کنیم، ریشه‌ها را می‌یابیم و با دقت مهندسی آن را بهینه‌سازی می‌کنیم.»</blockquote>
 
                     <div class="status-panel">
                         <div class="row"><span>ROLE</span><span class="val">MD × Full-Stack Developer</span></div>
@@ -820,114 +833,114 @@
         </section>
 
         <section class="why-us">
-            <p style="color: #bbb; margin-bottom: 30px;">چرا برندهای بزرگ به سایتوفیل اعتماد می‌کنند؟</p>
+            <p style="color: #bbb; margin-bottom: 30px;">چرا سازمان‌ها و برندهای پیشرو این تخصص را برمی‌گزینند؟</p>
             <div class="stats-grid">
                 <div class="stat-item">
                     <span class="stat-number count-up" data-target="100">0</span>%
-                    <span>رضایت مشتری</span>
+                    <span>رضایتمندی کارفرمایان</span>
                 </div>
                 <div class="stat-item">
                     <span class="stat-number count-up" data-target="86">0</span>
-                    <span>پروژه موفق</span>
+                    <span>پروژه موفق پیاده‌سازی شده</span>
                 </div>
                 <div class="stat-item">
                     <span class="stat-number count-up" data-target="24">0</span>/7
-                    <span>پشتیبانی</span>
+                    <span>پشتیبانی و پایداری فنی</span>
                 </div>
             </div>
         </section>
 
         <section class="section-pad" id="process">
             <span class="cmd-line">$ <span>git log --workflow</span></span>
-            <h2 class="section-title">روند درمان (نحوه‌ی همکاری)</h2>
+            <h2 class="section-title">متدولوژی اجرایی</h2>
             <div class="timeline">
                 <div class="timeline-item reveal-up">
                     <div class="timeline-marker"><i class="fas fa-magnifying-glass"></i></div>
                     <span class="timeline-hash">#commit_01</span>
-                    <h3>ویزیت اولیه</h3>
-                    <p>کشف نیاز واقعی و تشخیص مشکل اصلی کسب‌وکار شما؛ دقیقاً مثل اولین جلسه‌ی یک پزشک با بیمار.</p>
+                    <h3>تحلیل و عارضه‌یابی</h3>
+                    <p>شناسایی دقیق نیازهای زیرساختی و تحلیل چالش‌های کسب‌وکار جهت تدوین راهکار بهینه.</p>
                 </div>
                 <div class="timeline-item reveal-up">
                     <div class="timeline-marker"><i class="fas fa-pen-nib"></i></div>
                     <span class="timeline-hash">#commit_02</span>
-                    <h3>تجویز معماری</h3>
-                    <p>طراحی نقشه‌راه فنی و بصری، متناسب با نیاز خاص پروژه‌ی شما.</p>
+                    <h3>طراحی استراتژیک</h3>
+                    <p>تدوین نقشه راه فنی و بصری پروژه منطبق بر استانداردهای مهندسی و نیاز مخاطب هدف.</p>
                 </div>
                 <div class="timeline-item reveal-up">
                     <div class="timeline-marker"><i class="fas fa-code"></i></div>
                     <span class="timeline-hash">#commit_03</span>
-                    <h3>عمل جراحی کد</h3>
-                    <p>توسعه‌ی واقعی اینجا اتفاق می‌افتد؛ کدنویسی تمیز، دقیق و بدون عارضه.</p>
+                    <h3>توسعه و مهندسی کد</h3>
+                    <p>پیاده‌سازی لایه‌های فنی با تمرکز بر پایداری، سرعت و امنیت زیرساخت پروژه‌.</p>
                 </div>
                 <div class="timeline-item reveal-up">
                     <div class="timeline-marker"><i class="fas fa-flask"></i></div>
                     <span class="timeline-hash">#commit_04</span>
-                    <h3>ویزیت پس از عمل</h3>
-                    <p>تست کامل، رفع باگ، و اطمینان از بهبودی کامل سیستم پیش از مرخص شدن.</p>
+                    <h3>ارزیابی و تضمین کیفیت</h3>
+                    <p>انجام تست‌های جامع و بهینه‌سازی نهایی جهت اطمینان از عملکرد بی‌نقص سیستم در شرایط عملیاتی.</p>
                 </div>
                 <div class="timeline-item reveal-up">
                     <div class="timeline-marker"><i class="fas fa-rocket"></i></div>
                     <span class="timeline-hash">#commit_05</span>
-                    <h3>ترخیص و پیگیری</h3>
-                    <p>لانچ نهایی سایت، به همراه پشتیبانی مستمر؛ مثل پیگیری دوره‌ی نقاهت.</p>
+                    <h3>استقرار و پشتیبانی</h3>
+                    <p>راه‌اندازی نهایی محصول و ارائه خدمات پشتیبانی فنی جهت حفظ پایداری و ارتقای مداوم سیستم.</p>
                 </div>
             </div>
         </section>
 
         <section class="section-pad" id="cases" style="background: linear-gradient(to bottom, transparent, rgba(0,20,0,0.3));">
             <span class="cmd-line">$ <span>cat ./case-files/*.log</span></span>
-            <h2 class="section-title">پرونده‌های درمان‌شده</h2>
+            <h2 class="section-title">نمونه پروژه‌های شاخص</h2>
             <div class="grid-container">
                 <article class="card case-card reveal-up">
                     <span class="case-id">CASE_FILE_01</span>
                     <h3>پلتفرم آموزش پزشکی آنلاین</h3>
-                    <div class="case-row"><b>علائم:</b> حجم بالای محتوا، تجربه کاربری ضعیف.</div>
-                    <div class="case-row"><b>درمان:</b> بازطراحی کامل رابط کاربری و معماری محتوا برای هزاران دانشجو.</div>
+                    <div class="case-row"><b>چالش:</b> حجم بالای محتوا و ضعف در تجربه کاربری.</div>
+                    <div class="case-row"><b>راهکار:</b> بازطراحی کامل معماری اطلاعات و رابط کاربری جهت تسهیل فرآیند آموزش.</div>
                     <span class="status-tag">STATUS: RESOLVED</span>
                 </article>
                 <article class="card case-card reveal-up">
                     <span class="case-id">CASE_FILE_02</span>
-                    <h3>ربات‌های هوشمند مسنجر</h3>
-                    <div class="case-row"><b>علائم:</b> ارتباط دستی و کند با کاربران.</div>
-                    <div class="case-row"><b>درمان:</b> طراحی بات‌های اتوماسیون با پردازش هوشمند پیام.</div>
+                    <h3>سیستم‌های هوشمند ارتباطی</h3>
+                    <div class="case-row"><b>چالش:</b> فرآیندهای دستی و کند در تعامل با کاربران.</div>
+                    <div class="case-row"><b>راهکار:</b> طراحی و پیاده‌سازی بات‌های پیشرفته با قابلیت پردازش هوشمند اطلاعات.</div>
                     <span class="status-tag">STATUS: RESOLVED</span>
                 </article>
                 <article class="card case-card reveal-up">
                     <span class="case-id">CASE_FILE_03</span>
-                    <h3>افزونه اختصاصی وردپرس</h3>
-                    <div class="case-row"><b>علائم:</b> نبود ابزار بصری برای محتوای پیچیده.</div>
-                    <div class="case-row"><b>درمان:</b> ساخت افزونه‌ی نقشه‌ذهنی با ویرایشگر زنده.</div>
+                    <h3>توسعه افزونه‌های تخصصی وب</h3>
+                    <div class="case-row"><b>چالش:</b> عدم وجود ابزارهای بصری مدیریت محتوای پیچیده.</div>
+                    <div class="case-row"><b>راهکار:</b> پیاده‌سازی ماژول‌های اختصاصی با قابلیت ویرایش زنده و بصری.</div>
                     <span class="status-tag">STATUS: RESOLVED</span>
                 </article>
                 <article class="card case-card reveal-up">
                     <span class="case-id">CASE_FILE_04</span>
-                    <h3>سیستم خزش و استخراج داده</h3>
-                    <div class="case-row"><b>علائم:</b> نیاز به جمع‌آوری خودکار حجم بالای داده.</div>
-                    <div class="case-row"><b>درمان:</b> طراحی خزشگر هوشمند با عبور از سیستم‌های ضدبات.</div>
+                    <h3>سیستم‌های استخراج و تحلیل داده</h3>
+                    <div class="case-row"><b>چالش:</b> نیاز به جمع‌آوری و تحلیل خودکار داده‌های حجیم.</div>
+                    <div class="case-row"><b>راهکار:</b> طراحی خزشگرهای هوشمند با قابلیت عبور از پروتکل‌های محدودکننده.</div>
                     <span class="status-tag">STATUS: RESOLVED</span>
                 </article>
             </div>
         </section>
 
         <section class="section-pad" id="faq">
-            <span class="cmd-line">$ <span>man sitophil</span></span>
-            <h2 class="section-title">سوالات شایع</h2>
+            <span class="cmd-line">$ <span>man khastavane</span></span>
+            <h2 class="section-title">پرسش‌های متداول</h2>
             <div class="faq-list">
                 <div class="faq-item">
-                    <button class="faq-q">یک پروژه‌ی وب معمولاً چقدر طول می‌کشد؟ <i class="fas fa-chevron-down"></i></button>
-                    <div class="faq-a"><p>بسته به پیچیدگی، چیزی بین ۲ تا ۶ هفته. دقیقاً مثل تشخیص پزشکی، اول کامل بررسی می‌کنیم تا زمان‌بندی واقعی بدهیم، نه یک عدد الکی.</p></div>
+                    <button class="faq-q">زمان‌بندی اجرای یک پروژه وب به چه صورت است؟ <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-a"><p>مدت زمان اجرا بسته به ابعاد و پیچیدگی فنی پروژه، معمولاً بین ۲ تا ۶ هفته متغیر است. تعیین زمان دقیق پس از مرحله تحلیل و عارضه‌یابی اولیه صورت می‌گیرد.</p></div>
                 </div>
                 <div class="faq-item">
-                    <button class="faq-q">بعد از تحویل سایت، پشتیبانی هم شامل می‌شود؟ <i class="fas fa-chevron-down"></i></button>
-                    <div class="faq-a"><p>بله. هیچ عمل جراحی‌ای بدون ویزیت پس از عمل تمام نمی‌شود؛ پشتیبانی و رفع باگ بخش ثابتی از همکاری ماست.</p></div>
+                    <button class="faq-q">آیا پس از اتمام پروژه، خدمات پشتیبانی ارائه می‌گردد؟ <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-a"><p>بله؛ ارائه خدمات پشتیبانی فنی، رفع باگ‌های احتمالی و تضمین پایداری سیستم، بخش لاینفک تعهدات ما در قبال پروژه‌های واگذار شده است.</p></div>
                 </div>
                 <div class="faq-item">
-                    <button class="faq-q">چرا یک پزشک تصمیم گرفت برنامه‌نویس شود؟ <i class="fas fa-chevron-down"></i></button>
-                    <div class="faq-a"><p>چون هر دو حرفه به یک مهارت نیاز دارند: گوش‌دادن دقیق به علائم، پیش از نوشتن نسخه. این عادت، مستقیم وارد کیفیت کدی می‌شود که برای شما نوشته می‌شود.</p></div>
+                    <button class="faq-q">مزیت همکاری با متخصصی با پیشینه پزشکی و مهندسی چیست؟ <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-a"><p>این تخصص دوگانه منجر به رویکردی تحلیلی و عمیق در حل مسائل می‌گردد. همان دقتی که در تشخیص پزشکی به کار می‌رود، در مهندسی نرم‌افزار و تحلیل سیستم‌ها جهت ارائه راهکارهای دقیق و بدون نقص اعمال می‌شود.</p></div>
                 </div>
                 <div class="faq-item">
-                    <button class="faq-q">سئوی سایت من چطور تضمین می‌شود؟ <i class="fas fa-chevron-down"></i></button>
-                    <div class="faq-a"><p>سئوی تکنیکال را از پایه می‌سازیم: ساختار، سرعت بارگذاری، دیتای ساختاریافته؛ نه فقط چند کلمه‌ی کلیدی تزریق‌شده در متن.</p></div>
+                    <button class="faq-q">استراتژی بهینه‌سازی سایت (SEO) به چه شکلی پیاده‌سازی می‌شود؟ <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-a"><p>تمرکز اصلی ما بر سئو تکنیکال و زیرساختی است؛ شامل بهینه‌سازی سرعت، معماری داده‌های ساختاریافته و کدهای تمیز، که پایدارترین نوع ارتقای رتبه در موتورهای جستجو محسوب می‌شود.</p></div>
                 </div>
             </div>
         </section>
@@ -935,13 +948,13 @@
 
     <footer>
         <div class="cta-box">
-            <h2 style="margin-bottom: 2rem; color: #fff;">پروژه بعدی شما، شاهکار بعدی ماست.</h2>
-            <a href="javascript:void(0)" class="cta-btn tech-font" onclick="openContactForm()">START PROJECT_</a>
+            <h2 style="margin-bottom: 2rem; color: #fff;">ایده‌های شما، با دقت مهندسی ما به واقعیت تبدیل می‌شوند.</h2>
+            <a href="javascript:void(0)" class="cta-btn tech-font" onclick="openContactForm()">START COLLABORATION_</a>
         </div>
         <div class="copy tech-font">
-            &copy; 2025 SITOPHIL. ALL RIGHTS RESERVED. <br> SYSTEM STATUS: ONLINE
+            &copy; 2025 DR. ABOLFAZL KHASTAVANE. ALL RIGHTS RESERVED. <br> SYSTEM STATUS: ONLINE
         </div>
-        <div class="footer-tagline">DOCTOR-CODED. BUG-FREE. (ALMOST.)</div>
+        <div class="footer-tagline">PRECISION ENGINEERING. CLINICAL DIAGNOSIS. DIGITAL EXCELLENCE.</div>
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
@@ -1025,6 +1038,27 @@
         }
         animate();
 
+        // Three.js Camera Scroll Animation
+        gsap.to(camera.position, {
+            z: 20,
+            scrollTrigger: {
+                trigger: "body",
+                start: "top top",
+                end: "bottom bottom",
+                scrub: 1
+            }
+        });
+
+        gsap.to(particlesMesh.rotation, {
+            y: Math.PI * 2,
+            scrollTrigger: {
+                trigger: "body",
+                start: "top top",
+                end: "bottom bottom",
+                scrub: 2
+            }
+        });
+
         window.addEventListener('resize', () => {
             camera.aspect = window.innerWidth / window.innerHeight;
             camera.updateProjectionMatrix();
@@ -1059,10 +1093,13 @@
             }
         });
 
-        // The "Cinematic" Reveal Animation
+        // The "Cinematic" 3D Reveal Animation
         tl.to(wordElements, {
             opacity: 1,
             y: 0,
+            z: 0,
+            rotationX: 0,
+            rotationY: 0,
             scale: 1,
             filter: "blur(0px)",
             color: "#00ff41",
@@ -1070,6 +1107,14 @@
             stagger: 0.2, // Smooth flow
             duration: 1,
             ease: "power2.out"
+        });
+
+        // Initialize words with more 3D transform
+        gsap.set(wordElements, {
+            z: -200,
+            rotationX: 45,
+            rotationY: 20,
+            transformPerspective: 1000
         });
 
         // --- 3. Number Counter Animation for 'Why Us' ---
@@ -1095,20 +1140,93 @@
             progressBar.style.width = pct + '%';
         });
 
-        // --- 5. Generic Reveal-Up Animation for new sections ---
+        // --- 5. Enhanced 3D Reveal and Tilt Animations ---
         gsap.utils.toArray('.reveal-up').forEach(el => {
-            gsap.set(el, { opacity: 0, y: 40 });
+            gsap.set(el, {
+                opacity: 0,
+                y: 100,
+                rotationX: -15,
+                z: -100
+            });
             gsap.to(el, {
                 opacity: 1,
                 y: 0,
-                duration: 0.8,
-                ease: "power2.out",
+                rotationX: 0,
+                z: 0,
+                duration: 1.2,
+                ease: "power3.out",
                 scrollTrigger: {
                     trigger: el,
-                    start: "top 85%",
+                    start: "top 90%",
                     toggleActions: "play none none reverse"
                 }
             });
+        });
+
+        // 3D Tilt Effect for Cards (Disabled on Touch Devices for better UX)
+        const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+        gsap.utils.toArray('.card').forEach(card => {
+            if (isTouchDevice) return;
+
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = (y - centerY) / 10;
+                const rotateY = (centerX - x) / 10;
+
+                gsap.to(card, {
+                    rotationX: rotateX,
+                    rotationY: rotateY,
+                    scale: 1.05,
+                    duration: 0.5,
+                    ease: "power2.out"
+                });
+            });
+
+            card.addEventListener('mouseleave', () => {
+                gsap.to(card, {
+                    rotationX: 0,
+                    rotationY: 0,
+                    scale: 1,
+                    duration: 0.5,
+                    ease: "power2.out"
+                });
+            });
+        });
+
+        // Parallax depth for background sections
+        gsap.to(".services-section", {
+            backgroundPositionY: "20%",
+            ease: "none",
+            scrollTrigger: {
+                trigger: ".services-section",
+                start: "top bottom",
+                end: "bottom top",
+                scrub: true
+            }
+        });
+
+        // 3D Perspective Rotation for sections on scroll
+        gsap.utils.toArray('section').forEach(section => {
+            if (section.classList.contains('pinned-section')) return;
+
+            gsap.fromTo(section,
+                { rotationX: 5, opacity: 0.8 },
+                {
+                    rotationX: -5,
+                    opacity: 1,
+                    scrollTrigger: {
+                        trigger: section,
+                        start: "top bottom",
+                        end: "bottom top",
+                        scrub: true
+                    }
+                }
+            );
         });
 
         // --- 6. Skill Bars Fill Animation ---
@@ -1172,25 +1290,25 @@
     <div id="contactModal" class="modal">
         <div class="modal-content tech-font">
             <span class="close-modal">&times;</span>
-            <h2 class="green-glow" style="margin-bottom: 20px;">SYSTEM_CONTACT_FORM</h2>
+            <h2 class="green-glow" style="margin-bottom: 20px;">درخواست مشاوره تخصصی</h2>
             <form id="contactForm">
                 <div class="form-group">
-                    <label for="name">نام (NAME):</label>
+                    <label for="name">نام و نام خانوادگی:</label>
                     <input type="text" id="name" name="name" required placeholder="نام خود را وارد کنید">
                 </div>
                 <div class="form-group">
-                    <label for="phone">شماره تماس (PHONE):</label>
+                    <label for="phone">شماره تماس:</label>
                     <input type="tel" id="phone" name="phone" required placeholder="۰۹۱۲۳۴۵۶۷۸۹">
                 </div>
                 <div class="form-group">
-                    <label for="work">حوزه کاری (FIELD):</label>
-                    <input type="text" id="work" name="work" required placeholder="مثلاً: طراحی سایت">
+                    <label for="work">زمینه فعالیت:</label>
+                    <input type="text" id="work" name="work" required placeholder="مثلاً: طراحی سایت تخصصی">
                 </div>
                 <div class="captcha-container">
-                    <label id="captchaQuestion">PROVE_YOU_ARE_HUMAN: 2 + 2 = ?</label>
-                    <input type="text" id="captchaAnswer" required placeholder="پاسخ را اینجا بنویسید">
+                    <label id="captchaQuestion">تأیید هویت (PROVE_YOU_ARE_HUMAN): 2 + 2 = ?</label>
+                    <input type="text" id="captchaAnswer" required placeholder="پاسخ را اینجا وارد کنید">
                 </div>
-                <button type="submit" class="cta-btn tech-font" style="width: 100%; background: transparent; cursor: pointer; border: 1px solid var(--terminal-green); padding: 10px; color: var(--terminal-green);">SEND_MESSAGE</button>
+                <button type="submit" class="cta-btn tech-font" style="width: 100%; background: transparent; cursor: pointer; border: 1px solid var(--terminal-green); padding: 10px; color: var(--terminal-green);">ارسال درخواست (SEND_MESSAGE)</button>
                 <div id="formStatus"></div>
             </form>
         </div>
@@ -1219,7 +1337,7 @@
         const captchas = [
             { q: "2 + 2 = ? (Hint: Not 5)", a: "4" },
             { q: "What is 1 + 1 in binary?", a: "10" },
-            { q: "Type 'SITOPHIL' in CAPS", a: "SITOPHIL" },
+            { q: "Type 'KHASTAVANE' in CAPS", a: "KHASTAVANE" },
             { q: "The answer to Life, the Universe, and Everything?", a: "42" }
         ];
         let currentCaptcha = captchas[Math.floor(Math.random() * captchas.length)];
@@ -1250,7 +1368,7 @@
 
             try {
                 // The URL will be configured by the user in the Worker setup
-                const workerUrl = 'https://sitophilalarmtotel.sitopheel.workers.dev/';
+                const workerUrl = 'https://sitophilalarmtotel.sitopheel.workers.dev/'; // This is a specific endpoint, keeping it unless instructed otherwise
 
                 if (workerUrl.includes('YOUR_CLOUDFLARE_WORKER_URL')) {
                     formStatus.style.color = "#ffaa00";
